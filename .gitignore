@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+.pytest_cache/
+
+# Node / Electron
+node_modules/
+desktop/frontend/dist/
+desktop/dist-electron/
+
+# Sensitive Runtime Storage, Keys, Databases & Evidence
+storage/
+!storage/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+*.enc
+*.key
+.env
+
+# Models (large binary weights)
+models/detection/*.onnx
+models/recognition/*.onnx

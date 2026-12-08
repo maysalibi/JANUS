@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    background-color: #080B10;
+    color: #E8EDF3;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0F16;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #273442;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3B4E63;
+  }
+}
+
+.janus-panel {
+  @apply bg-[#111923] border border-[#273442] rounded-md;
+}
+
+.janus-elevated {
+  @apply bg-[#17222E] border border-[#273442] rounded-md;
+}
+
+.janus-input {
+  @apply w-full bg-[#080B10] border border-[#273442] rounded px-3 py-2 text-sm text-[#E8EDF3] placeholder-[#94A2B2]/60 focus:outline-none focus:border-[#54B6D0] transition-colors;
+}
+
+.janus-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded text-sm font-medium bg-[#54B6D0] text-[#080B10] hover:bg-[#6BC4DC] disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+}
+
+.janus-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded text-sm font-medium bg-[#17222E] text-[#E8EDF3] border border-[#273442] hover:border-[#8CAFC4] disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+}
+
+.janus-btn-danger {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded text-sm font-medium bg-[#D96D76]/15 text-[#D96D76] border border-[#D96D76]/40 hover:bg-[#D96D76]/25 disabled:opacity-50 transition-colors;
+}

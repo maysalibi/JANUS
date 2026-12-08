@@ -1,0 +1,43 @@
+{
+  "name": "janus-desktop",
+  "version": "1.0.0",
+  "description": "JANUS — Advanced Facial Recognition & Digital Investigation Management System",
+  "main": "electron/main/index.js",
+  "scripts": {
+    "dev:electron": "electron .",
+    "build:win": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "org.janus.investigation",
+    "productName": "JANUS",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "files": [
+      "electron/**/*",
+      "frontend/dist/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "../backend",
+        "to": "backend",
+        "filter": [
+          "**/*",
+          "!.venv/**/*",
+          "!**/__pycache__/**/*"
+        ]
+      }
+    ]
+  }
+}
